@@ -1,6 +1,6 @@
-# PolyMAN: A Hybrid Mamba-Based Framework for Real-Time Polyp Segmentation
+# PolyMAN: A decoupled parallel CNN-Mamba framework for efficient polyp segmentation
 
-Official PyTorch implementation of **"PolyMAN: A Hybrid Mamba-Based Framework for Real-Time Polyp Segmentation"**.
+Official PyTorch implementation of **"PolyMAN: A decoupled parallel CNN-Mamba framework for efficient polyp segmentation"**.
 
 ## Overview
 **PolyMAN** is a hybrid Mamba-based polyp segmentation framework engineered to achieve a superior balance between segmentation accuracy, real-time computational efficiency, and cross-dataset robustness. By effectively incorporating selective Mamba-based state space modeling alongside specialized feature extraction modules, PolyMAN captures long-range contextual dependencies while preserving fine-grained boundary details.
@@ -123,7 +123,7 @@ If you find this repository useful, please cite the corresponding paper:
 
 ```bibtex
 @article{PolyMAN,
-  title={PolyMAN: A Decoupled Parallel Mamba Framework for Real-Time Polyp Segmentation},
+  title={PolyMAN: A decoupled parallel CNN-Mamba framework for efficient polyp segmentation},
   author={...},
   journal={...},
   year={2026}
